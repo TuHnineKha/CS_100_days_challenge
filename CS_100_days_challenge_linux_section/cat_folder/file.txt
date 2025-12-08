@@ -1,0 +1,5 @@
+total 12
+-rw-rw-r-- 1 tuhnine tuhnine  71 Nov 12 10:11 cat_file4.txt
+-rw-rw-r-- 1 tuhnine tuhnine 159 Nov 12 10:24 cat_file5_combined.txt
+-rw-rw-r-- 1 tuhnine tuhnine  34 Nov 12 09:48 file1.txt
+-rw-rw-r-- 1 tuhnine tuhnine   0 Nov 12 10:27 file.txt

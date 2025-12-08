@@ -1,0 +1,13 @@
+Java
+Kotlin
+Linux
+Git & GitHub
+Web Development
+
+
+Pythin
+Docker
+My Sql
+
+Wed Nov 12 09:48:22 AM +0630 2025
+/home/tuhnine/Desktop/CS_100Days_Challenge/cat_folder

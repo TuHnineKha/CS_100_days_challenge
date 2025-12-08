@@ -1,0 +1,2 @@
+This is the content of touch file 1.
+Hello World!
